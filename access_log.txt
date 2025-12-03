@@ -1,0 +1,3 @@
+USB Connected: 22:43  
+User: yourname  
+Path opened: \Secrets\
